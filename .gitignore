@@ -1,0 +1,12 @@
+﻿data/
+results/
+*.csv
+*.mat
+*.parquet
+*.h5
+*.pt
+*.pth
+*.aux
+*.log
+*.out
+*.synctex.gz
